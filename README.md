@@ -14,7 +14,8 @@
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/Zimzheng/readme-launchpad.git "$HOME/.agents/skills/readme-launchpad"
+git clone https://github.com/Zimzheng/readme-launchpad.git \
+  "$HOME/.agents/skills/readme-launchpad"
 ```
 
 在目标仓库中打开 Codex，输入下面这段请求。首次试用会得到按优先级排序的问题清单，每条指出涉及的章节和建议改法。

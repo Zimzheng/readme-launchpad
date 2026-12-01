@@ -14,15 +14,17 @@ A fresh installation requires Git. Clone the skill into the [Codex user skills d
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/Zimzheng/readme-launchpad.git "$HOME/.agents/skills/readme-launchpad"
+git clone https://github.com/Zimzheng/readme-launchpad.git \
+  "$HOME/.agents/skills/readme-launchpad"
 ```
 
 Open Codex in the target repository and send the prompt below. The first review gives you a prioritized list of issues with the affected section and a suggested fix for each.
 
 ```text
 Use $readme-launchpad to review this repository's README and suggest changes first.
-Prioritize problems that affect first use, verify the install commands, and name the section for each finding.
-Use Simplified Chinese as the primary language and review the existing English version too.
+Prioritize problems that affect first use. Verify the install
+commands and name the section for each finding.
+Use Simplified Chinese and review the existing English version too.
 ```
 
 When you are ready to edit, ask for a rewrite based on the review and a matching English version, or scope it to one section such as installation.

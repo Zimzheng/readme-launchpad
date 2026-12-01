@@ -4,23 +4,30 @@
 
 </div>
 
-<p align="center"><strong>让 AI Agent 把仓库事实写成清晰、好上手的 GitHub README</strong></p>
+<p align="center"><strong>面向 AI Agent 的 GitHub README 撰写、改写与审查技能</strong></p>
 
-<p align="center">核对项目、组织页面、展示真实效果，并维护多语言版本。</p>
+<p align="center">从仓库事实出发，组织内容、做演示、核验上手路径，并维护多语言版本。</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#安装与上手">安装与上手</a> · <a href="#适用场景">适用场景</a> · <a href="SKILL.md">技能规则</a></p>
+<p align="center"><a href="#安装与上手">安装与上手</a> · <a href="#示例--从零撰写-readme">撰写示例</a> · <a href="SKILL.md">技能规则</a></p>
 
 <p align="center">
-  <a href="#试一次-readme-审查">
-    <img src="assets/readme-preview.zh-CN.png" alt="简体中文 README 渲染预览，展示一条可复制的审查请求和预期结果。点击查看上手步骤。" width="840">
+  <a href="#示例--从零撰写-readme">
+    <img src="assets/readme-preview.zh-CN.png" alt="简体中文撰写示例。展示如何请 Agent 编写 README 初稿，以及预期交付内容。" width="840">
   </a>
 </p>
 
+## 适用场景
+
+- **从零撰写** · 根据代码、配置和使用示例，为新项目或缺少文档的仓库写出第一份 README。
+- **改写已有文档** · 可以重构整页、补充演示或只更新一节，同步受影响的命令、链接和翻译。
+- **只做审查** · 按影响列出事实、上手路径和页面呈现的问题，附上依据与修改建议。
+- **发布前检查** · 验证可公开的链接与素材，检查常见敏感信息，并追溯采用内容的来源。
+
 ## 安装与上手
 
-README Launchpad 是一个 [Agent Skill](https://agentskills.io/specification)。把整个技能目录放到所用助手配置的技能目录中，再按该助手的方式调用。审查需要读取目标仓库，改写需要编辑权限，执行命令和发布还取决于宿主能力与授权。
+README Launchpad 是一个 [Agent Skill](https://agentskills.io/specification)。把整个技能目录放到所用助手配置的技能目录中，再按该助手的方式调用。撰写、改写和审查都会核对仓库资料。写入文件、执行命令和公开发布分别取决于宿主能力与任务授权。
 
 ### 安装示例 · Codex
 
@@ -34,21 +41,15 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
 
 已有 Git 克隆可以在原目录运行 `git pull --ff-only`。
 
-### 试一次 README 审查
+### 示例 · 从零撰写 README
 
 ```text
-用 readme-launchpad 审查当前仓库的 README。
-按影响排序，指出安装或首次使用的问题。
-核对仓库里的依据，先给建议。
+用 readme-launchpad 为当前项目撰写 README。
+先核对代码、配置与示例，再写项目介绍和上手步骤。
+有可验证的结果时，选一份演示放到首页。
 ```
 
-**你会得到**一份按优先级排列的问题清单，每项写明涉及的章节、核对依据和建议改法。
-
-## 适用场景
-
-- **新建或重写** · 从代码和示例核对功能，安排首屏、演示、安装与首次使用。
-- **定点修改** · 只改指定的部分，按需更新相关链接、示例和翻译。
-- **审查或发布准备** · 找出读不通、跑不通或证据不足的地方，检查公开素材并追溯引用来源。
+**预期交付**是一份 README 初稿，包含项目定位、可复制的上手步骤和适合该项目的示例。
 
 ## 校验
 

@@ -4,23 +4,30 @@
 
 </div>
 
-<p align="center"><strong>Un flujo de trabajo para que los agentes de IA escriban README claros y útiles</strong></p>
+<p align="center"><strong>Una habilidad para redactar, mejorar y revisar README de GitHub</strong></p>
 
-<p align="center">Verifica el repositorio, organiza la página, muestra resultados reales y mantén las traducciones.</p>
+<p align="center">Organiza el contenido, las demos, los pasos de inicio verificados y las traducciones a partir del repositorio.</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#instalación-y-primer-uso">Instalación y primer uso</a> · <a href="#casos-de-uso">Casos de uso</a> · <a href="SKILL.md">Instrucciones</a></p>
+<p align="center"><a href="#instalación-y-primer-uso">Instalación y primer uso</a> · <a href="#ejemplo--escribir-un-readme-desde-cero">Ejemplo de redacción</a> · <a href="SKILL.md">Instrucciones</a></p>
 
 <p align="center">
-  <a href="#prueba-una-revisión-del-readme">
-    <img src="assets/readme-preview.es.png" alt="Vista previa del README en español con una solicitud de revisión que se puede copiar y su resultado esperado. Abre la guía de inicio." width="840">
+  <a href="#ejemplo--escribir-un-readme-desde-cero">
+    <img src="assets/readme-preview.es.png" alt="Ejemplo de redacción en español con una solicitud de primer borrador del README y el resultado esperado." width="840">
   </a>
 </p>
 
+## Casos de uso
+
+- **Redactar desde cero** · Usa el código, la configuración y ejemplos que funcionen para escribir el primer README de un proyecto nuevo o sin documentación.
+- **Mejorar un README existente** · Reorganiza la página, añade una demo o ajusta una sección. Actualiza los comandos, enlaces y traducciones afectados.
+- **Revisar y recomendar** · Prioriza los problemas de precisión, configuración y presentación. Indica la evidencia y una propuesta de mejora.
+- **Preparar la publicación** · Verifica los enlaces y materiales públicos, busca información sensible y rastrea las fuentes de los elementos adoptados.
+
 ## Instalación y primer uso
 
-README Launchpad es una [habilidad para agentes](https://agentskills.io/specification). Coloca el directorio completo donde tu asistente carga sus habilidades e invócalo según sus convenciones. La revisión requiere acceso de lectura al repositorio. La edición, la ejecución de comandos y la publicación dependen del entorno y de los permisos concedidos para la tarea.
+README Launchpad es una [habilidad para agentes](https://agentskills.io/specification). Coloca el directorio completo donde tu asistente carga sus habilidades e invócalo según sus convenciones. La redacción, la edición y la revisión se apoyan en el repositorio. Modificar archivos, ejecutar comandos y publicar depende del entorno y de los permisos de cada tarea.
 
 ### Ejemplo de instalación · Codex
 
@@ -34,21 +41,15 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
 
 Si ya tienes un clon de Git, ejecuta `git pull --ff-only` desde su directorio original.
 
-### Prueba una revisión del README
+### Ejemplo · Escribir un README desde cero
 
 ```text
-Revisa este README con readme-launchpad.
-Prioriza los problemas de instalación o de primer uso.
-Contrasta los datos con el repositorio y sugiere cambios.
+Usa readme-launchpad para redactar el README del proyecto.
+Consulta el código, los ajustes y los ejemplos.
+Describe el proyecto y muestra cómo empezar a usarlo.
 ```
 
-**Resultado esperado.** Una lista priorizada de problemas con la sección afectada, la evidencia del repositorio y una corrección sugerida.
-
-## Casos de uso
-
-- **Crear o reescribir** · Comprueba las funciones en el código y los ejemplos. Organiza la introducción, la demostración, la instalación y el primer uso.
-- **Editar una sección** · Revisa la parte solicitada y actualiza sus enlaces, ejemplos o traducciones cuando proceda.
-- **Revisar o preparar la publicación** · Detecta pasos confusos, rutas que no funcionan o afirmaciones sin respaldo. Revisa el material que se publicará y rastrea las fuentes de los elementos adoptados.
+**Entrega esperada.** Un primer borrador con una presentación clara, pasos de inicio que se pueden copiar y un ejemplo pertinente.
 
 ## Validación
 

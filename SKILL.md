@@ -44,6 +44,8 @@ Order sections around the primary reader's first decision. A product evaluator m
 evidence first, while a user arriving to install may need the shortest working path immediately.
 When both groups are common, put the main action near the top and give readers a direct route to
 the preview or quick start if it sits further down. Prefer concrete outcomes over feature inventories.
+When the project supports distinct workflows, make their main outcomes visible
+in the overview. Present the quick start as one representative example.
 
 Keep attribution accurate and brief near the end, with links to preserved notices and licenses.
 A long upstream comparison or innovation inventory belongs in a linked document unless choosing

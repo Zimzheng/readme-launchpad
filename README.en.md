@@ -4,23 +4,30 @@
 
 </div>
 
-<p align="center"><strong>Give AI agents a workflow for clear, usable GitHub READMEs</strong></p>
+<p align="center"><strong>An agent skill for writing, improving, and reviewing GitHub READMEs</strong></p>
 
-<p align="center">Verify the repository, organize the page, show real results, and maintain language variants.</p>
+<p align="center">Turn repository evidence into useful docs, demos, verified setup steps, and maintained translations.</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#install-and-try">Install and try</a> · <a href="#use-cases">Use cases</a> · <a href="SKILL.md">Skill instructions</a></p>
+<p align="center"><a href="#install-and-try">Install and try</a> · <a href="#example--write-a-readme-from-scratch">Writing example</a> · <a href="SKILL.md">Skill instructions</a></p>
 
 <p align="center">
-  <a href="#try-a-readme-review">
-    <img src="assets/readme-preview.en.png" alt="Rendered English README preview with a copyable review prompt and its expected result. Opens the quick start." width="840">
+  <a href="#example--write-a-readme-from-scratch">
+    <img src="assets/readme-preview.en.png" alt="English writing example with a request for a first README draft and its expected deliverable." width="840">
   </a>
 </p>
 
+## Use cases
+
+- **Write from scratch** · Turn code, configuration, and working examples into the first README for a new or undocumented project.
+- **Improve existing docs** · Rework the whole page, add a demo, or edit a single section. Update affected commands, links, and translations.
+- **Review and recommend** · Prioritize problems with facts, setup, and presentation. Report the evidence and a suggested fix for each.
+- **Prepare to publish** · Verify public links and assets, check for common sensitive material, and trace borrowed elements to their sources.
+
 ## Install and try
 
-README Launchpad is an [Agent Skill](https://agentskills.io/specification). Place the complete skill directory where your assistant loads skills, then invoke it using that assistant’s conventions. Review requires repository access. Editing, command execution, and publishing depend on the host’s capabilities and the permissions available for the task.
+README Launchpad is an [Agent Skill](https://agentskills.io/specification). Place the complete skill directory where your assistant loads skills, then invoke it using that assistant’s conventions. Writing, editing, and review use evidence from the repository. Changing files, executing commands, and publishing each depend on the host and the permissions for the task.
 
 ### Installation example · Codex
 
@@ -34,21 +41,15 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
 
 For an existing Git clone, run `git pull --ff-only` in its original directory.
 
-### Try a README review
+### Example · Write a README from scratch
 
 ```text
-Use readme-launchpad to review this repository’s README.
-Prioritize issues that affect installation or first use.
-Verify the evidence and suggest fixes before editing.
+Use readme-launchpad to write this project’s README.
+Check the code, configuration, and examples first.
+Explain the project and show how to get started.
 ```
 
-**Expected result.** A prioritized list of issues with the affected section, repository evidence, and a suggested fix.
-
-## Use cases
-
-- **Create or rewrite** · Verify features against code and examples, then organize the opening, demo, installation, and first use.
-- **Edit a section** · Revise the requested portion and update its links, examples, or translations as needed.
-- **Review or prepare to publish** · Find confusing steps, broken first-use paths, or unsupported claims. Review what will be published and trace borrowed elements to their sources.
+**Expected deliverable.** A first README draft with a clear introduction, copyable setup steps, and a relevant example.
 
 ## Validate
 

@@ -37,6 +37,11 @@ When the README credits borrowed material, match each claim to its linked
 upstream artifact. Verify retained notices for reused material and check that
 translated credits describe the same contribution.
 
+When the README explains a choice among alternatives, verify the project's
+claimed capabilities against its implementation and any named alternative
+against current primary sources. Keep the same decision criteria and caveats
+across language versions.
+
 Before a public commit or push, inspect the intended diff and staged files for
 sensitive material, unintended outputs, and unsanitized screenshots. The validator
 recognizes only some patterns; it is not a complete secret scanner.

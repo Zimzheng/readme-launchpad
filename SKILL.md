@@ -46,6 +46,8 @@ When both groups are common, put the main action near the top and give readers a
 the preview or quick start if it sits further down. Prefer concrete outcomes over feature inventories.
 When the project supports distinct workflows, make their main outcomes visible
 in the overview. Present the quick start as one representative example.
+Show the project's concrete capabilities and their outputs even when the
+README already includes use cases. Ground both in the current implementation.
 
 Keep attribution accurate and brief near the end, with links to preserved notices and licenses.
 A long upstream comparison or innovation inventory belongs in a linked document unless choosing
@@ -67,6 +69,11 @@ content structure, or working on language assets, host installation, attribution
   existing docs, demos, and deployment configuration.
 - Identify the audience, the one-sentence value proposition, the shortest
   successful install/run path, and what evidence can demonstrate the result.
+- For a whole-page draft, redesign, or audit, assess what the intended reader
+  would realistically use instead. If that choice matters and the project has
+  a substantiated reason to be chosen, explain it near the overview. Use the
+  [positioning procedure](references/readme-playbook.md#10-position-the-project-among-alternatives).
+  Keep targeted edits within their requested scope.
 - Verify installation commands against the repository's actual files and tools.
   Do not publish placeholder commands, untested package names, or guessed URLs.
 - Preserve useful project-specific information. Keep the README as a landing

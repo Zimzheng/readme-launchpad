@@ -10,13 +10,27 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#instalación-y-primer-uso">Instalación y primer uso</a> · <a href="#ejemplo--escribir-un-readme-desde-cero">Ejemplo de redacción</a> · <a href="SKILL.md">Instrucciones</a></p>
+<p align="center"><a href="#instalación-y-primer-uso">Instalación y primer uso</a> · <a href="#ejemplo--escribir-un-readme-desde-cero">Ejemplo de redacción</a> · <a href="#por-qué-elegir-readme-launchpad">Por qué elegirlo</a> · <a href="#funciones">Funciones</a> · <a href="SKILL.md">Instrucciones</a></p>
 
 <p align="center">
   <a href="#ejemplo--escribir-un-readme-desde-cero">
     <img src="assets/readme-preview.es.png" alt="Ejemplo de redacción en español con una solicitud de primer borrador del README y el resultado esperado." width="840">
   </a>
 </p>
+
+## Por qué elegir README Launchpad
+
+Para preparar un borrador de Markdown rápidamente, readme.so ofrece secciones editables y ReadmeAI puede generar un borrador a partir de un repositorio. Si ya usas un entorno compatible con Agent Skills, github-readme-generator también redacta, actualiza o revisa el README a partir del código, los manifiestos y las pruebas. [readme.so](https://github.com/octokatherine/readme.so#readme) · [ReadmeAI](https://github.com/eli64s/readme-ai#readme) · [github-readme-generator](https://github.com/pekral/github-readme-generator#readme)
+
+**README Launchpad resulta útil cuando el README es la puerta de entrada a un proyecto que se actualiza con frecuencia.** Si un lanzamiento cambia el comando de instalación, quizá haya que renovar la demo y las traducciones. La habilidad reúne en un flujo de trabajo para el agente la comprobación del repositorio, el posicionamiento, la presentación visual y la revisión previa a la publicación. Al entregar el cambio, deja constancia de qué se ejecutó, qué se contrastó con el código y qué queda por verificar.
+
+## Funciones
+
+- **Verificar hechos y posicionamiento.** Comprueba el comportamiento actual a partir del código, la configuración, los manifiestos y los ejemplos. Cuando los lectores deban elegir entre opciones, verifica las diferencias pertinentes y explica cuándo importan.
+- **Redactar y actualizar el README.** Organiza la introducción, las funciones, los pasos de instalación que se pueden copiar y el primer ejemplo funcional. Permite redactar desde cero, reescribir la página, editar una sección o revisar sin editar.
+- **Mostrar evidencia visual.** Selecciona capturas reales, resultados de comandos o diagramas y añade enlaces a los ejemplos o demos. La creación de recursos y la comprobación visual dependen de las herramientas disponibles.
+- **Sincronizar traducciones.** Actualiza las descripciones, comandos, navegación y textos de imagen de los idiomas elegidos, y comprueba los enlaces entre versiones.
+- **Validar y entregar.** El script de Python incluido comprueba enlaces locales, recursos, enlaces a otros idiomas y patrones frecuentes de texto sensible. El agente comprueba por separado los enlaces externos, la ejecución y la presentación, e indica el estado de cada verificación.
 
 ## Casos de uso
 

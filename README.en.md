@@ -10,13 +10,27 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#install-and-try">Install and try</a> · <a href="#example--write-a-readme-from-scratch">Writing example</a> · <a href="SKILL.md">Skill instructions</a></p>
+<p align="center"><a href="#install-and-try">Install and try</a> · <a href="#example--write-a-readme-from-scratch">Writing example</a> · <a href="#why-readme-launchpad">Why Launchpad</a> · <a href="#features">Features</a> · <a href="SKILL.md">Skill instructions</a></p>
 
 <p align="center">
   <a href="#example--write-a-readme-from-scratch">
     <img src="assets/readme-preview.en.png" alt="English writing example with a request for a first README draft and its expected deliverable." width="840">
   </a>
 </p>
+
+## Why README Launchpad?
+
+For a quick Markdown draft, readme.so offers editable sections, and ReadmeAI can generate a draft from a repository. If you already use a host that loads Agent Skills, github-readme-generator also uses code, manifests, and tests to write, refresh, or audit a README. [readme.so](https://github.com/octokatherine/readme.so#readme) · [ReadmeAI](https://github.com/eli64s/readme-ai#readme) · [github-readme-generator](https://github.com/pekral/github-readme-generator#readme)
+
+**Use README Launchpad when the README is a project entry point you plan to maintain.** A release can change the install command, make a demo outdated, and require updates across languages. The skill gives your agent one workflow for repository evidence, positioning, visual presentation, and pre-publish checks. The handoff records what actually ran, what was checked against source, and what still needs verification.
+
+## Features
+
+- **Verify facts and positioning.** Establish current behavior from code, configuration, manifests, and examples. When readers face a real choice, verify the relevant differences and explain who benefits.
+- **Write and update the README.** Structure the introduction, features, copyable installation steps, and a first successful example. Draft from scratch, rewrite the page, edit one section, or review without editing.
+- **Present visual evidence.** Choose real screenshots, command output, or diagrams and link to the relevant example or demo. Asset creation and rendering depend on the available tools.
+- **Keep translations aligned.** Update claims, commands, navigation, and image descriptions across the selected languages, and check the links between versions.
+- **Validate and hand off.** The bundled Python script checks local links, assets, language links, and common sensitive-text patterns. The agent checks external destinations, command results, and rendering separately, and reports their verification status.
 
 ## Use cases
 

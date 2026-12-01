@@ -10,13 +10,27 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
 
-<p align="center"><a href="#安装与上手">安装与上手</a> · <a href="#示例--从零撰写-readme">撰写示例</a> · <a href="SKILL.md">技能规则</a></p>
+<p align="center"><a href="#安装与上手">安装与上手</a> · <a href="#示例--从零撰写-readme">撰写示例</a> · <a href="#为什么用-readme-launchpad">为什么用</a> · <a href="#功能">功能</a> · <a href="SKILL.md">技能规则</a></p>
 
 <p align="center">
   <a href="#示例--从零撰写-readme">
     <img src="assets/readme-preview.zh-CN.png" alt="简体中文撰写示例。展示如何请 Agent 编写 README 初稿，以及预期交付内容。" width="840">
   </a>
 </p>
+
+## 为什么用 README Launchpad
+
+如果只需要快速拼出一份 Markdown，readme.so 提供可编辑的章节，ReadmeAI 可以从仓库生成草稿。已经有支持 Agent Skills 的助手时，github-readme-generator 也能依据代码、清单和测试撰写、更新或审查 README。 [readme.so](https://github.com/octokatherine/readme.so#readme) · [ReadmeAI](https://github.com/eli64s/readme-ai#readme) · [github-readme-generator](https://github.com/pekral/github-readme-generator#readme)
+
+**README Launchpad 适合把 README 当作长期维护的项目入口。** 比如一次发版改了安装命令，演示截图和多个语言版本也要跟进。它把仓库核验、定位说明、视觉呈现和发布检查交给同一个 Agent 工作流，并让维护者在交付时看清哪些步骤实际跑过、哪些只查过源码、哪些还待验证。
+
+## 功能
+
+- **核对事实与定位。** 从代码、配置、依赖清单和示例确认项目现在能做什么。读者需要在相似方案之间选择时，核实差异并写清适用条件。
+- **编写和更新 README。** 组织项目介绍、功能、可复制的安装命令与首次成功的示例。支持从零起草、整页改写、定点更新和只读审查。
+- **设计视觉演示。** 选择真实截图、命令输出或图示，制作适合 GitHub 的呈现，并链接到对应示例或演示。生成与渲染取决于所用工具。
+- **同步多语言版本。** 同步已选语言中的功能描述、命令、导航和图片说明，检查各版本是否互相链接。
+- **校验与交付。** 随附的 Python 脚本可检查本地链接、资源、语言入口和常见敏感文本模式。Agent 另行核对外部链接、运行效果和页面呈现，记录每项验证的实际状态。
 
 ## 适用场景
 

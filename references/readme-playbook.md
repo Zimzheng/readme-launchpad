@@ -11,7 +11,8 @@ based on evidence in the repository instead of mechanically filling a template.
 | Reader question | Suitable README element |
 |---|---|
 | What is this? | Name and concrete one-sentence description |
-| Why would I use it? | A few outcome-oriented capabilities and one representative use case |
+| What can it do? | Concrete capabilities, the inputs they use, and the results they deliver |
+| When would I choose it? | A use case plus a substantiated reason to choose it among the reader's options, when relevant |
 | What does it look like? | Screenshot, GIF, terminal recording, diagram, or labeled mockup |
 | Can I try it now? | Shortest verified install and run commands |
 | How does it fit my work? | Brief usage example, architecture note, or linked demo |
@@ -223,3 +224,39 @@ Acceptance checks (editorial judgment, not keyword bans):
 
 Do not add brittle tests that reject version headings or enforce one section order. Mechanical
 validation checks links and common publishing risks; it cannot determine editorial clarity.
+
+## 10. Position the project among alternatives
+
+For a new README, a whole-page revision, or a full audit, identify the reader's
+job and the options they might actually choose. Those can include a direct
+competitor, a general-purpose tool, an existing dependency, or a manual workflow.
+An internal repository can have a meaningful choice between team workflows.
+A repository with one prescribed use may only need to explain its purpose.
+
+1. **Decide whether the choice matters.** If readers have a plausible substitute
+   and the project has a relevant difference or trade-off, surface that decision
+   near the overview. If the choice is immaterial, keep the page focused on
+   purpose, capabilities, and first use. In a full audit, flag a missing reason
+   when it would help readers decide.
+2. **Check each side at the same level.** Establish what the project actually
+   does from its code, configuration, working examples, or documented workflow.
+   Check the current primary docs or repository for any named alternative.
+   Acknowledge overlaps. Separate documented behavior from test results and
+   observations. A source that does not mention a feature cannot establish
+   that the alternative lacks it.
+3. **Write the choice as a practical situation.** State who benefits, when the
+   distinction matters, and the outcome or trade-off it changes. One paragraph
+   or a few decision-focused bullets can be enough. Link the exact supporting
+   sources and reserve a table for choices readers genuinely need to compare.
+   Keep the feature list separate enough that readers can find what the project
+   does without reading the comparison.
+4. **Stay within the evidence.** If a named comparison cannot be checked, use
+   the demonstrated fit and state any open comparison questions in the handoff.
+   Claims about performance, adoption, cost savings, exclusivity, or superiority
+   require evidence for that claim and its scope. Keep the publication language
+   equivalent across translations.
+
+For example, a local migration utility can explain why a team with an
+offline approval requirement would choose a workflow that exports reviewable
+migration plans, if the repository actually provides it. A repo containing a
+team's required configuration may simply describe its role and how to apply it.

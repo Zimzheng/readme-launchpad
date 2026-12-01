@@ -58,20 +58,13 @@ readme-launchpad でこのプロジェクトの README を作成してくださ�
 
 **成果物の例。** プロジェクトの概要、コピーできる導入手順、実際の用途に合った例を含む README の初稿です。
 
-<details>
-<summary>作成例のプレビューを表示</summary>
-
-<p align="center">
-  <img src="assets/readme-preview.ja.png" alt="日本語の作成例。README の初稿を依頼する文と、得られる成果を示しています。" width="840">
-</p>
-
-</details>
-
 ## ツールの選び方
+
+**導入手順、デモ、翻訳をまとめて保守するときは README Launchpad が適しています。** たとえば CLI のインストール方法が変わった場合、メインの README、影響のある翻訳、デモへのリンクを一緒に更新し、実行したコマンドとソースで確認したコマンドを報告できます。このリポジトリが実例です。5 言語で同じ切り替えリンクを使い、同梱のスクリプトで全版のローカルリンク、画像パス、言語リンクを一度に検査できます。
 
 - **ブラウザーでセクションを組み立てる。** readme.so では編集、並べ替え、プレビュー、書き出しができます。 [readme.so](https://github.com/octokatherine/readme.so#readme)
 - **CLI でリポジトリから下書きを生成する。** ReadmeAI は複数のモデルサービスとオフラインモードに対応しています。 [ReadmeAI](https://github.com/eli64s/readme-ai#readme)
-- **リポジトリ内の根拠をもとにエージェントで作成・レビューする。** github-readme-generator も根拠の確認、引き渡し前の検証、編集を伴わないレビューに対応しています。README Launchpad はデモと翻訳の同期、公開前の素材と出典、検証状況の引き渡しを重視します。 [同種スキルの手順](https://github.com/pekral/github-readme-generator#readme)
+- **ソースに基づく執筆や、編集を伴わないレビューが中心の場合。** github-readme-generator は根拠の扱いと引き渡し前の確認手順を明記し、読み取り専用のレビューにも対応しています。 [同種スキルの手順](https://github.com/pekral/github-readme-generator#readme)
 
 ## 検証
 
@@ -80,7 +73,8 @@ Python 3 があれば、スキルのリポジトリで次のチェックを実�
 [執筆と出典](references/readme-playbook.md) · [ビジュアル設計](references/visual-design.md) · [検証と引き渡し](references/verification.md)
 
 ```bash
-python3 scripts/validate_readme.py README.md --repo-root .
+python3 scripts/validate_readme.py README.md --repo-root . \
+  --variants README.en.md README.zh-TW.md README.ja.md README.es.md
 ```
 
 ## 参考資料

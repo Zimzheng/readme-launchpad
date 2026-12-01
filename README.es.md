@@ -58,20 +58,13 @@ Describe el proyecto y muestra cómo empezar a usarlo.
 
 **Entrega esperada.** Un primer borrador con una presentación clara, pasos de inicio que se pueden copiar y un ejemplo pertinente.
 
-<details>
-<summary>Ver la vista previa del ejemplo</summary>
-
-<p align="center">
-  <img src="assets/readme-preview.es.png" alt="Ejemplo de redacción en español con una solicitud de primer borrador del README y el resultado esperado." width="840">
-</p>
-
-</details>
-
 ## Cómo elegir
+
+**Elige README Launchpad cuando el mismo cambio afecte a las instrucciones, las demos y las traducciones.** Si cambia la instalación de una CLI, el agente puede actualizar el README principal, las traducciones y los enlaces a las demos en un mismo cambio. Al entregar el trabajo, indica qué comandos ejecutó y cuáles comprobó en el código. Este repositorio es un ejemplo práctico: sus cinco ediciones comparten la navegación por idiomas y el script incluido permite comprobar los enlaces locales, las rutas de las imágenes y los enlaces de idioma en una sola ejecución.
 
 - **Organizar secciones en el navegador.** readme.so permite editar y ordenar secciones, ver el resultado y exportarlo. [readme.so](https://github.com/octokatherine/readme.so#readme)
 - **Generar un borrador desde un repositorio con una CLI.** ReadmeAI admite varios servicios de modelos y ofrece un modo sin conexión. [ReadmeAI](https://github.com/eli64s/readme-ai#readme)
-- **Redactar o auditar con un agente a partir del repositorio.** github-readme-generator también cubre la comprobación de evidencias, la validación previa a la entrega y las auditorías sin edición. README Launchpad pone el énfasis en sincronizar demos y traducciones, comprobar los recursos y su atribución antes de publicar y comunicar el estado de las comprobaciones. [Flujo de la otra habilidad](https://github.com/pekral/github-readme-generator#readme)
+- **Para redactar a partir del código o auditar sin editar.** github-readme-generator documenta sus reglas de evidencia y las comprobaciones previas a la entrega, y ofrece auditorías de solo lectura. [Flujo de la otra habilidad](https://github.com/pekral/github-readme-generator#readme)
 
 ## Validación
 
@@ -80,7 +73,8 @@ Con Python 3, ejecuta esta comprobación desde el repositorio de la habilidad. E
 [Redacción y atribución](references/readme-playbook.md) · [Diseño visual](references/visual-design.md) · [Verificación y entrega](references/verification.md)
 
 ```bash
-python3 scripts/validate_readme.py README.md --repo-root .
+python3 scripts/validate_readme.py README.md --repo-root . \
+  --variants README.en.md README.zh-TW.md README.ja.md README.es.md
 ```
 
 ## Referencias

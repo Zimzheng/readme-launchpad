@@ -58,20 +58,13 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
 
 **预期交付**是一份 README 初稿，包含项目定位、可复制的上手步骤和适合该项目的示例。
 
-<details>
-<summary>展开查看撰写示例预览</summary>
-
-<p align="center">
-  <img src="assets/readme-preview.zh-CN.png" alt="简体中文撰写示例。展示如何请 Agent 编写 README 初稿，以及预期交付内容。" width="840">
-</p>
-
-</details>
-
 ## 如何选择
+
+**需要同时维护说明、演示和译版时，优先考虑 README Launchpad。** 比如 CLI 改了安装方式，Agent 会按同一次变更处理主 README、受影响的译版与演示链接，交付时说明哪些命令实际跑过、哪些只核对了源码。这一点也体现在本仓库：当前页面就是成品，五种语言共享同一套入口，随附脚本可以一次检查它们的本地链接、图片路径和语言跳转。
 
 - **在浏览器中手动编排章节。** readme.so 提供可编辑、可拖放的章节，以及预览和导出。 [readme.so](https://github.com/octokatherine/readme.so#readme)
 - **用 CLI 从仓库生成初稿。** ReadmeAI 支持多种模型服务，也提供离线模式。 [ReadmeAI](https://github.com/eli64s/readme-ai#readme)
-- **让 Agent 按仓库证据撰写或审查。** github-readme-generator 也包含事实核对、交付前验证和只读审查；README Launchpad 在这类工作流中着重处理演示与译版的同步、公开发布前的素材与来源核对，以及验证状态的交接。 [同类技能的流程](https://github.com/pekral/github-readme-generator#readme)
+- **重点是基于源码写作或只读审查。** github-readme-generator 有明确的证据规则和交付前检查，也支持只读审查。 [同类技能的流程](https://github.com/pekral/github-readme-generator#readme)
 
 ## 校验
 
@@ -80,7 +73,8 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
 [写作与归因](references/readme-playbook.md) · [视觉设计](references/visual-design.md) · [验证与交付](references/verification.md)
 
 ```bash
-python3 scripts/validate_readme.py README.md --repo-root .
+python3 scripts/validate_readme.py README.md --repo-root . \
+  --variants README.en.md README.zh-TW.md README.ja.md README.es.md
 ```
 
 ## 参考来源

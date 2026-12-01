@@ -65,6 +65,9 @@ any copyable commands or requests available as Markdown text. Refresh the image
 if its underlying example changes. Use a workflow diagram when the process
 itself is what the reader needs to understand.
 
+If the README itself demonstrates the result, use the live page as the example.
+Add a separate preview when it shows an outcome readers cannot see there.
+
 Capture an existing runnable product when feasible. Crop irrelevant browser
 chrome and private details while retaining enough context to understand the
 result. Inspect generated assets after creation. Do not invent performance

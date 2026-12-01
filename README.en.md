@@ -58,20 +58,13 @@ Explain the project and show how to get started.
 
 **Expected deliverable.** A first README draft with a clear introduction, copyable setup steps, and a relevant example.
 
-<details>
-<summary>View the writing example preview</summary>
-
-<p align="center">
-  <img src="assets/readme-preview.en.png" alt="English writing example with a request for a first README draft and its expected deliverable." width="840">
-</p>
-
-</details>
-
 ## Choosing a tool
+
+**Choose README Launchpad when instructions, demos, and translations need to change together.** If a CLI changes its install method, the agent can update the main README, affected translations, and demo links in the same change, and report which commands it ran and which it checked against source. This repository is a working example: the five editions share their language navigation, and the bundled checker can validate their local links, image paths, and language links in one run.
 
 - **Assemble sections in a browser.** readme.so supports editing and arranging sections, previewing the README, and exporting it. [readme.so](https://github.com/octokatherine/readme.so#readme)
 - **Generate a first draft from a repository with a CLI.** ReadmeAI supports multiple model services and an offline mode. [ReadmeAI](https://github.com/eli64s/readme-ai#readme)
-- **Have an agent write or audit from repository evidence.** github-readme-generator also covers evidence, pre-handoff validation, and read-only audits. README Launchpad emphasizes keeping demos and translations aligned, checking assets and credit before publication, and recording verification status in the handoff. [Peer skill workflow](https://github.com/pekral/github-readme-generator#readme)
+- **For source-grounded writing or a read-only audit.** github-readme-generator documents its evidence rules and pre-handoff checks, and supports read-only audits. [Peer skill workflow](https://github.com/pekral/github-readme-generator#readme)
 
 ## Validate
 
@@ -80,7 +73,8 @@ With Python 3, run this check from the skill repository. The script checks local
 [Writing and attribution](references/readme-playbook.md) · [Visual design](references/visual-design.md) · [Verification and handoff](references/verification.md)
 
 ```bash
-python3 scripts/validate_readme.py README.md --repo-root .
+python3 scripts/validate_readme.py README.md --repo-root . \
+  --variants README.en.md README.zh-TW.md README.ja.md README.es.md
 ```
 
 ## References

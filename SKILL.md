@@ -23,6 +23,9 @@ Identify the primary reader (evaluator, user, contributor, or operator) and the
 project's distribution model. A published package, source-only project, hosted
 app, and research artifact need different quick starts. Check publication before
 suggesting a package install; distinguish using the product from building it.
+For a portable skill, keep the description and main workflow host-neutral.
+Put host-specific paths and invocation in labeled examples, and describe only
+the integration and permissions the repository or host documentation establishes.
 
 ## Keep the README about the current product
 

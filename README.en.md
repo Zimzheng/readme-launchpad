@@ -1,16 +1,30 @@
+<div align="center">
+
 # README Launchpad
 
-[简体中文](README.md) · [English](README.en.md)
+</div>
 
-**Help Codex turn repository facts into a GitHub README readers can understand and use.**
+<p align="center"><strong>Give AI agents a workflow for clear, usable GitHub READMEs</strong></p>
 
-Verify features and commands, then organize the landing page, previews and language variants. Ask for a full rewrite, one section, or a review first.
+<p align="center">Verify the repository, organize the page, show real results, and maintain language variants.</p>
 
-[Install and try](#install-and-try) · [See the redesign](#see-the-redesign) · [Read the skill](SKILL.md)
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.es.md">Español</a></p>
+
+<p align="center"><a href="#install-and-try">Install and try</a> · <a href="#use-cases">Use cases</a> · <a href="SKILL.md">Skill instructions</a></p>
+
+<p align="center">
+  <a href="#try-a-readme-review">
+    <img src="assets/readme-preview.en.png" alt="Rendered English README preview with a copyable review prompt and its expected result. Opens the quick start." width="840">
+  </a>
+</p>
 
 ## Install and try
 
-A fresh installation requires Git. Clone the skill into the [Codex user skills directory](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills):
+README Launchpad is an [Agent Skill](https://agentskills.io/specification). Place the complete skill directory where your assistant loads skills, then invoke it using that assistant’s conventions. Review requires repository access. Editing, command execution, and publishing depend on the host’s capabilities and the permissions available for the task.
+
+### Installation example · Codex
+
+With Git installed, run this in a compatible shell on macOS, Linux, or another environment to clone into the [Codex user skills directory](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills):
 
 ```bash
 mkdir -p "$HOME/.agents/skills"
@@ -18,45 +32,36 @@ git clone https://github.com/Zimzheng/readme-launchpad.git \
   "$HOME/.agents/skills/readme-launchpad"
 ```
 
-Open Codex in the target repository and send the prompt below. The first review gives you a prioritized list of issues with the affected section and a suggested fix for each.
+For an existing Git clone, run `git pull --ff-only` in its original directory.
+
+### Try a README review
 
 ```text
-Use $readme-launchpad to review this repository's README and suggest changes first.
-Prioritize problems that affect first use. Verify the install
-commands and name the section for each finding.
-Use Simplified Chinese and review the existing English version too.
+Use readme-launchpad to review this repository’s README.
+Prioritize issues that affect installation or first use.
+Verify the evidence and suggest fixes before editing.
 ```
 
-When you are ready to edit, ask for a rewrite based on the review and a matching English version, or scope it to one section such as installation.
+**Expected result.** A prioritized list of issues with the affected section, repository evidence, and a suggested fix.
 
-To update an existing Git clone, run `git pull --ff-only` in its original directory. Other agents that read `SKILL.md` can load the complete skill directory using their host configuration. The bundled validator requires Python 3.
+## Use cases
 
-## See the redesign
+- **Create or rewrite** · Verify features against code and examples, then organize the opening, demo, installation, and first use.
+- **Edit a section** · Revise the requested portion and update its links, examples, or translations as needed.
+- **Review or prepare to publish** · Find confusing steps, broken first-use paths, or unsupported claims. Review what will be published and trace borrowed elements to their sources.
 
-**This README is a worked example.** [View the previous version](https://github.com/Zimzheng/readme-launchpad/blob/68c1473d439ff1f0574f8fd12b083fa2de5496ca/README.en.md)
+## Validate
 
-- **Shorter path to a first result.** Installation and a copyable review request appear before the workflow explanation, with the expected result stated up front.
-- **A real example on the page.** The opening links directly to the redesign. The workflow diagram sits with the explanation for readers who want the details.
-- **Credits tied to specific choices.** Each credit explains the practice adopted and links to the page that documents or demonstrates it.
-
-## How it works
-
-[![README Launchpad workflow showing language choice, repository verification, writing and publishing checks.](assets/readme-launchpad-workflow.en.svg)](SKILL.md)
-
-The agent checks claims and commands against code, configuration and examples, then organizes first use and previews around reader needs. It updates existing language variants together and reports the checks it performed, such as running the install steps or reviewing a rendered page.
-
-Run the bundled mechanical check from the skill repository:
-
-```bash
-python3 scripts/validate_readme.py README.md --repo-root . --variants README.en.md
-```
-
-The validator checks local links, assets, language switches and common sensitive-text patterns. Verify commands, external destinations and visual readability separately.
+With Python 3, run this check from the skill repository. The script checks local links, assets, and common sensitive-text patterns. Verify product claims, live links, command behavior, and rendering separately.
 
 [Writing and attribution](references/readme-playbook.md) · [Visual design](references/visual-design.md) · [Verification and handoff](references/verification.md)
 
+```bash
+python3 scripts/validate_readme.py README.md --repo-root .
+```
+
 ## References
 
-- **Skillshare** inspired the opening navigation to installation and the example. Its team scenario informed the decision to show one practical first task. [Opening navigation](https://github.com/runkids/skillshare#readme) · [Team scenario](https://github.com/runkids/skillshare#why-skillshare)
-- **Bane Sullivan's README guide** recommends minimal usage examples and simple installation, reflected here in the adjacent install commands and first review prompt. [Original guide](https://github.com/banesullivan/README)
-- **GitHub's formatting documentation** specifies the syntax for section jumps and relative image paths. [Section links and relative paths](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links)
+- **Skillshare** inspired the shared language switcher, prominent task links, and early preview. [Language links in source](https://github.com/runkids/skillshare/blob/main/README.md#L7-L9) · [Project homepage](https://github.com/runkids/skillshare#readme)
+- **Bane Sullivan’s README guide** informed the pairing of simple installation with a minimal usage example. [Original guide](https://github.com/banesullivan/README)
+- **GitHub’s formatting documentation** specifies section links and relative image paths. [Official documentation](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links)

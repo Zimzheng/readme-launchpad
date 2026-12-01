@@ -92,6 +92,11 @@ When optional variants are requested, make each a maintained peer document:
 Do not create an unrequested translation or add a language switcher that points
 to nonexistent files.
 
+For several languages, show each language in its own name and keep the same
+switcher on every version. Check the paths in both directions and check local
+section anchors after translation. When a central preview contains instructional
+text, render it from each locale's example or use a language-neutral visual.
+
 ## 5. Release checklist
 
 - Claims, commands, links, package names, and asset paths match the repository.

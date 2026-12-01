@@ -52,6 +52,12 @@ reviewing a GIF, check that the opening frame or adjacent caption makes sense
 on its own, the focal content stays readable, and the loop has time to show
 the outcome. A static screenshot or a short text example is often enough.
 
+For a documentation tool, capture the rendered deliverable or an excerpt from
+the real example. Link the image to the readable source or result, and keep
+any copyable commands or requests available as Markdown text. Refresh the image
+if its underlying example changes. Use a workflow diagram when the process
+itself is what the reader needs to understand.
+
 Capture an existing runnable product when feasible. Crop irrelevant browser
 chrome and private details while retaining enough context to understand the
 result. Inspect generated assets after creation. Do not invent performance

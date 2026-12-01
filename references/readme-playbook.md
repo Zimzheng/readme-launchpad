@@ -31,6 +31,12 @@ several components, a compact input-to-output diagram can show the relationship
 at a glance. Put exhaustive command lists and implementation detail in linked
 reference docs.
 
+Map capability coverage before deciding how much space each item gets. Group
+related capabilities by workflow stage or reader goal. Give each group an
+observable output. Emphasize a capability with an example or link when it
+changes how a reader would choose or adopt the project. Merge duplicate
+use-case and feature lists when both sections answer the same question.
+
 Use a GitHub alert for guidance readers could miss and act on, such as an
 installation prerequisite or a decision that affects setup. Keep alerts
 sparse so the main action stays easy to find.
@@ -240,16 +246,22 @@ A repository with one prescribed use may only need to explain its purpose.
    when it would help readers decide.
 2. **Check each side at the same level.** Establish what the project actually
    does from its code, configuration, working examples, or documented workflow.
-   Check the current primary docs or repository for any named alternative.
-   Acknowledge overlaps. Separate documented behavior from test results and
-   observations. A source that does not mention a feature cannot establish
-   that the alternative lacks it.
+   Start with the closest substitute, including alternatives that already do
+   much of the same work. Check its current usage docs, capability guide or
+   workflow instructions for the exact claims being compared. If a claim
+   depends on an integration, version, or mode, record that scope. Acknowledge
+   supported overlaps. Separate documented, observed, and unconfirmed behavior.
+   A source that does not mention a feature cannot establish that the
+   alternative lacks it.
 3. **Write the choice as a practical situation.** State who benefits, when the
    distinction matters, and the outcome or trade-off it changes. One paragraph
    or a few decision-focused bullets can be enough. Link the exact supporting
    sources and reserve a table for choices readers genuinely need to compare.
-   Keep the feature list separate enough that readers can find what the project
-   does without reading the comparison.
+   Keep the feature overview independent of the comparison. When capabilities
+   overlap, describe a demonstrated emphasis or combination of steps and when
+   it matters. Reserve claims of unique capability for differences verified on
+   both sides. Keep alternative descriptions as specific as the project
+   description.
 4. **Stay within the evidence.** If a named comparison cannot be checked, use
    the demonstrated fit and state any open comparison questions in the handoff.
    Claims about performance, adoption, cost savings, exclusivity, or superiority

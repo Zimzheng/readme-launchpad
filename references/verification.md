@@ -41,6 +41,9 @@ When the README explains a choice among alternatives, verify the project's
 claimed capabilities against its implementation and any named alternative
 against current primary sources. Keep the same decision criteria and caveats
 across language versions.
+Check whether the closest alternative documents the claimed capability in a
+different mode, extension, or workflow. Briefly identify any overlap that
+changes the reader's decision and drop unsupported negative claims.
 
 Before a public commit or push, inspect the intended diff and staged files for
 sensitive material, unintended outputs, and unsanitized screenshots. The validator

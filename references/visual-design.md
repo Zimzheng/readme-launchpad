@@ -18,6 +18,13 @@ mandatory heading orders.
 
 ## Compose a coherent page
 
+For a redesign with reference projects, read their rendered README and source.
+Identify the concrete layout decision that helps the intended reader. Adapt
+that decision to the project and link to its verified source. For a narrow
+layout, use a single column for the core reading path and keep long demos or
+secondary details near their relevant section. Check the rendered hierarchy
+and readability at desktop and narrow widths.
+
 - Start with the project name, the result it delivers, and the action readers
   are most likely to take. Use the first useful preview close to that opening
   when it helps readers evaluate the result. Keep a logo compact if it pushes

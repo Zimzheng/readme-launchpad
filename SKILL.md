@@ -48,6 +48,9 @@ When the project supports distinct workflows, make their main outcomes visible
 in the overview. Present the quick start as one representative example.
 Show the project's concrete capabilities and their outputs even when the
 README already includes use cases. Ground both in the current implementation.
+Group the core capabilities by how readers use the product. Give the
+evidence-backed capabilities that matter to adoption more space or a clearer
+example, while keeping the rest of the workflow visible.
 
 Keep attribution accurate and brief near the end, with links to preserved notices and licenses.
 A long upstream comparison or innovation inventory belongs in a linked document unless choosing
@@ -73,6 +76,7 @@ content structure, or working on language assets, host installation, attribution
   would realistically use instead. If that choice matters and the project has
   a substantiated reason to be chosen, explain it near the overview. Use the
   [positioning procedure](references/readme-playbook.md#10-position-the-project-among-alternatives).
+  Inspect the closest alternatives and explicitly acknowledge relevant overlap.
   Keep targeted edits within their requested scope.
 - Verify installation commands against the repository's actual files and tools.
   Do not publish placeholder commands, untested package names, or guessed URLs.

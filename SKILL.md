@@ -27,19 +27,20 @@ suggesting a package install; distinguish using the product from building it.
 ## Keep the README about the current product
 
 A README explains what the project does now, who it serves, and how to use it. For a general
-update, reassess the whole page against current behavior instead of appending a version-specific
-"what changed" section. Put release history and migration details in release notes, a changelog or
-linked migration guidance. Keep version numbers only where needed for installation, compatibility,
-a supported-version policy or an explicitly requested release-focused README.
+update, reassess the whole page against current behavior. Put release history and migration details
+in release notes, a changelog or linked migration guidance. If an existing or requested release
+callout serves readers and has a maintenance process, keep it brief and link to the full notes.
+Explain lasting capabilities in their relevant sections.
 
 Within the authorized scope, remove or rewrite stale defaults, claims, commands, screenshots,
 comparisons and limitations. Consolidate duplicate capability statements. Update existing sections
 and requested translations together; adding a correct paragraph does not fix contradictory old text.
 For a targeted edit, preserve unrelated material and report broader findings without expanding scope.
 
-Organize around the reader's decisions: understand the result, judge a credible example, see the
-capabilities, install, use, and find relevant limits. This is a reading sequence, not a mandatory
-section template. Prefer a few concrete outcomes over exhaustive implementation inventories.
+Order sections around the primary reader's first decision. A product evaluator may want credible
+evidence first, while a user arriving to install may need the shortest working path immediately.
+When both groups are common, put the main action near the top and give readers a direct route to
+the preview or quick start if it sits further down. Prefer concrete outcomes over feature inventories.
 
 Keep attribution accurate and brief near the end, with links to preserved notices and licenses.
 A long upstream comparison or innovation inventory belongs in a linked document unless choosing
@@ -52,8 +53,8 @@ that choice is missing; preserve it across follow-up edits in the same task.
 Do not infer language from account locale or folder names. Put the primary
 language in `README.md` and link only requested, existing variants.
 
-Read [readme-playbook.md](references/readme-playbook.md) when drafting or reviewing
-language assets, host installation, attribution, or release evidence.
+Read [readme-playbook.md](references/readme-playbook.md) when planning or auditing
+content structure, or working on language assets, host installation, attribution, or release evidence.
 
 ## Discover the product before writing
 
@@ -107,8 +108,8 @@ commands, remove generic sections, and inspect the final GitHub-compatible page.
   and verification status. Distinguish native skill discovery from manual reading,
   and local installation from cloud availability. Verify changing host conventions
   against official documentation; do not add hosts solely to fill a table.
-- Give complete, copyable commands. Include prerequisites only when required.
-  Separate ordinary user installation from contributor/development setup.
+- Give one complete, copyable path from required prerequisites to a recognizable first result.
+  Group supported alternatives by platform or audience when useful. Keep contributor setup separate.
 - Use concise sections chosen for the project: overview, demo, features, quick
   start, usage, architecture, configuration, examples, documentation,
   contributing, security, and license. Omit sections that add no value.
@@ -127,10 +128,10 @@ commands, remove generic sections, and inspect the final GitHub-compatible page.
   immediately before enabling or publishing the public site if not already authorized.
 - Preserve specific publishing authorization across follow-up edits to the same
   repository. Ask again only when destination, visibility or scope changes.
-- Distinguish reused code/assets, runtime dependencies and methodological
-  inspiration. Preserve required third-party notices. Optional acknowledgments
-  belong before the license section in README variants, not in task instructions;
-  use accurate wording and follow the user's preference.
+- For each borrowed element, state what was used and link to the most direct
+  verified source. Follow forks, curated lists, and local attributions upstream
+  when they point to the origin of that element. Follow the attribution procedure
+  in [readme-playbook.md](references/readme-playbook.md) and preserve required notices.
 
 ## Verify before handoff
 

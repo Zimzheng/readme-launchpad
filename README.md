@@ -2,84 +2,59 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
-**让 AI Agent 把项目事实整理成清晰、可信、方便上手的 GitHub README。**
+**让 Codex 根据仓库里的事实，写出读得懂、能上手的 GitHub README。**
 
-适合新建项目首页、整体重写、定点修订和文档审查。先理解项目当前能做什么，再组织效果、能力、安装与使用；更新时同步修正旧内容，保持整篇说明一致。
+从核对功能和命令，到组织首页、演示和多语言版本。可以整页改写，也可以只修一节或先做审查。
 
-[安装](#安装) · [使用](#使用) · [完整技能规则](SKILL.md)
+[安装与试用](#安装与试用) · [看改版实例](#改版实例) · [查看技能规则](SKILL.md)
 
-[![README 工作流示意：语言、项目核验、编写与发布检查](assets/readme-launchpad-workflow.svg)](SKILL.md)
+## 安装与试用
 
-上图为工作流示意，点击查看执行规则；并非成品 README 截图。
-
-## 能帮你做什么
-
-- **组织阅读路径**：让首次访问者快速理解项目、判断效果并找到开始使用的入口，不强制固定章节模板。
-- **整体维护内容**：按当前产品能力更新定位、示例、命令和限制；合并重复说明，把版本历史留给发布记录。
-- **核验而非编造**：结合代码、配置与可用示例检查事实、命令和支持范围，区分已验证内容与尚未验证的声明。
-- **设计有用的演示**：选择截图、图表或可点击预览，明确区分真实输出与示意图，链接到可用的演示或源文件。
-- **保持多语言一致**：沿用选定的主语言和辅助语言，同步更新文字、图注、链接与能力边界。
-- **检查公开发布内容**：检查内部链接、资源路径与常见敏感信息，精简来源说明并保留必要署名和许可证。
-
-整体优化会检查整篇；只要求修复某个部分时，技能保持修改范围，不擅自重写其他章节。
-
-## 安装
-
-需要能够读取仓库、编辑文件和执行本地命令的 Agent。安装使用 Git；机械校验器只依赖 Python 3 标准库，不需要 API Key 或额外 Python 包。
-
-在 Codex 中安装：
+新安装需要 Git。把技能装到 [Codex 的用户技能目录](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)：
 
 ```bash
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/Zimzheng/readme-launchpad.git "${CODEX_HOME:-$HOME/.codex}/skills/readme-launchpad"
+mkdir -p "$HOME/.agents/skills"
+git clone https://github.com/Zimzheng/readme-launchpad.git "$HOME/.agents/skills/readme-launchpad"
 ```
 
-更新已有克隆前，先保存自己的修改，然后执行：
-
-```bash
-cd "${CODEX_HOME:-$HOME/.codex}/skills/readme-launchpad"
-git pull --ff-only
-```
-
-其他支持 `SKILL.md` 的 Agent 可按其配置加载完整技能目录；保留 `agents/`、`references/`、`scripts/` 和 `assets/`。具体路径与发现机制以目标环境为准。
-
-## 使用
+在目标仓库中打开 Codex，输入下面这段请求。首次试用会得到按优先级排序的问题清单，每条指出涉及的章节和建议改法。
 
 ```text
-使用 $readme-launchpad 整体优化当前仓库的 README。
-主语言为简体中文，英文作为辅助语言。
-按项目当前能力重新组织说明，更新旧内容，保持简洁清晰。
+用 $readme-launchpad 审查当前仓库的 README，暂时只给建议。
+按优先级列出影响首次上手的问题，核对安装命令，并说明每条建议对应的章节。
+中文为主，已有英文版也一起检查。
 ```
 
-也可以缩小任务范围：
+准备动手时，可以改成“按审查结果改写 README 并同步英文版”，或指定一个章节，例如“只修正安装说明和对应英文”。
 
-```text
-只检查并修正安装章节和对应英文，不改其他内容。
-```
+已有 Git 克隆可在原目录执行 `git pull --ff-only`。其他支持 `SKILL.md` 的 Agent 可以按宿主配置加载整个技能目录。随附校验器需要 Python 3。
 
-或只请求审查：
+## 改版实例
 
-```text
-审查 README 的事实、上手路径和信息层级，列出问题与建议，先不修改。
-```
+**这份 README 就是一次实际改版。** [查看改版前的版本](https://github.com/Zimzheng/readme-launchpad/blob/68c1473d439ff1f0574f8fd12b083fa2de5496ca/README.md)
 
-语言选择缺失时会询问；同一任务沿用已确认的选择。技能输出实际 Markdown 和必要的视觉资产，并说明执行过的检查与未验证事项。公开推送、建仓或开启托管需要相应授权，已有授权在同一范围内沿用。
+- **缩短上手路径。** 把安装和第一条可直接使用的审查请求放到长篇说明之前，并写明会得到什么结果。
+- **让页面本身成为示例。** 首页直接链接改版实例；工作流图移到方法说明，供想了解过程的读者查看。
+- **把参考写具体。** 每条署名说清采用了什么做法，并链接到能说明这项做法的原始页面。
 
-## 校验与边界
+## 工作方式
 
-在技能仓库中检查自身 README 并运行校验器测试：
+[![README Launchpad 工作流示意图。涵盖语言选择、仓库核验、编写与发布检查。](assets/readme-launchpad-workflow.svg)](SKILL.md)
+
+Agent 根据代码、配置和示例核对描述与命令，然后按读者需要组织上手路径和演示。已有语言版本同步更新。交付时说明实际查过什么，例如是否执行安装和是否检查渲染页面。
+
+在技能仓库中可运行随附的机械校验：
 
 ```bash
 python3 scripts/validate_readme.py README.md --repo-root . --variants README.en.md
-python3 -m unittest discover -s tests -v
 ```
 
-检查其他仓库时，将脚本路径指向技能安装位置，并传入目标仓库的 README 与 `--repo-root`。额外发布文本可通过 `--publish-files` 指定，详见 `python3 scripts/validate_readme.py --help`。
+校验器检查本地链接、资源、语言入口和常见敏感文本模式。命令是否能运行、外部链接是否打开正确内容、页面是否易读，需要另外验证。
 
-机械检查覆盖标题、语言版本链接、相对图片与文件目标，以及常见本地路径和凭据模式；支持空格和 URL 编码路径。它不验证外部网址、页内锚点、翻译、安装可用性或视觉质量，也不保证发现所有敏感信息。事实核验、页面检查和二进制资产审查仍由 Agent 结合实际环境完成。
+[内容与归因](references/readme-playbook.md) · [视觉设计](references/visual-design.md) · [验证与交付](references/verification.md)
 
-## 进一步了解
+## 参考来源
 
-[技能规则](SKILL.md) · [编写与维护手册](references/readme-playbook.md) · [视觉设计](references/visual-design.md) · [验证与交付](references/verification.md)
-
-技能负责指导 Agent 工作，校验脚本提供机械检查；仓库访问、命令执行、浏览器和发布能力由宿主环境提供。实际可完成的检查应以当次执行证据为准。
+- **Skillshare** 的首屏任务导航启发了顶部的安装和实例入口；它的团队使用场景启发了用一条实际任务说明读者如何开始。 [首屏导航](https://github.com/runkids/skillshare#readme) · [团队使用场景](https://github.com/runkids/skillshare#why-skillshare)
+- **Bane Sullivan 的 README 指南** 提出的最小用法和简明安装，体现在连续呈现的安装命令和首次审查请求。 [指南原文](https://github.com/banesullivan/README)
+- **GitHub 官方格式文档** 是页内跳转和相对图片路径的语法依据。 [章节链接与相对路径](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links)

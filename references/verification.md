@@ -33,6 +33,10 @@ as described in visual-design.md; disclose renderer limitations.
 For requested language variants, keep commands, feature claims, asset destinations,
 and section meaning consistent. Do not create unrequested translations.
 
+When the README credits borrowed material, match each claim to its linked
+upstream artifact. Verify retained notices for reused material and check that
+translated credits describe the same contribution.
+
 Before a public commit or push, inspect the intended diff and staged files for
 sensitive material, unintended outputs, and unsanitized screenshots. The validator
 recognizes only some patterns; it is not a complete secret scanner.
